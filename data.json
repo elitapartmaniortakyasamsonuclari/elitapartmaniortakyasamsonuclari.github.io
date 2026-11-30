@@ -90,6 +90,13 @@
       "amount": 45000,
       "payer": "Efe",
       "date": "2026-11-24T18:17:39.501Z"
+    },
+    {
+      "id": "mx3llueokomvp",
+      "desc": "Kahve",
+      "amount": 50000,
+      "payer": "Efe",
+      "date": "2026-11-30T18:25:16.848Z"
     }
   ],
   "payments": [
