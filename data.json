@@ -204,6 +204,13 @@
       "to": "Efe",
       "amount": 38750,
       "date": "2026-11-15T16:37:35.696Z"
+    },
+    {
+      "id": "mx67mjl7mwa4o",
+      "from": "Yekta",
+      "to": "Efe",
+      "amount": 23750,
+      "date": "2026-12-02T14:17:13.387Z"
     }
   ],
   "rules": [
