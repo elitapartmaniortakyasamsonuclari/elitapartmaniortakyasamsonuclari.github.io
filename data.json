@@ -97,6 +97,13 @@
       "amount": 50000,
       "payer": "Efe",
       "date": "2026-11-30T18:25:16.848Z"
+    },
+    {
+      "id": "mxqilhkev3go7",
+      "desc": "tuvalet kağıdı çöp poseti",
+      "amount": 40000,
+      "payer": "Furkan",
+      "date": "2026-12-16T19:19:43.406Z"
     }
   ],
   "payments": [
